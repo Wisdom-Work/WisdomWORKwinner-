@@ -10,9 +10,9 @@
 <p>To sync between devices, your study data is copied to our database, hosted by Supabase in the EU (Stockholm, Sweden). We store your email address and, if you sign in with Google, the basic profile Google shares (your name, email address and profile picture). We use these only to sign you in and keep your data in sync. Each account can only read its own data.</p>
 <h2>Optional features that talk to other services</h2>
 <ul>
-<li><b>Google Calendar</b>: only if you press <i>Connect Google Calendar</i> and allow it. Wisdom Work asks for one permission, <code>calendar.events</code>, and uses it for two things only:
+<li><b>Google Calendar</b>: only if you press <i>Connect Google Calendar</i> and allow it. Wisdom Work asks for two permissions: <code>calendar.events</code> and <code>calendar.calendarlist.readonly</code> (to list your calendars so you can choose which ones to show). It uses them for these things only:
 <ul><li>to add your Wisdom Work study blocks to your own calendar, and to update or remove those same events when you change your plan;</li>
-<li>to read the start and end times of your other events (not their titles, descriptions or guests), so your plan avoids times when you are busy. These times stay in your browser on your device. They are not sent to our database, not synced and not in backups.</li></ul>
+<li>to read the title, start and end time of the events in the calendars you choose (not their descriptions, locations or guests), so they show faded in your Plan and your plan avoids times when you are busy. These events stay in your browser on your device. They are not sent to our database, not synced and not in backups, and you can remove them at any time with <i>Forget Google events</i>.</li></ul>
 The access Google gives the app is kept in memory only and expires after about an hour. You can disconnect at any time in the app or at <a href="https://myaccount.google.com/permissions">your Google Account permissions</a>.</li>
 <li><b>AI Coach</b>: only if you add your own Anthropic API key. Your questions and the study data you choose to include are sent to Anthropic to get an answer.</li>
 </ul>
